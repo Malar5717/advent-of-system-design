@@ -1,0 +1,13 @@
+{
+  "name": "snowflake-id-generator",
+  "version": "1.0.0",
+  "description": "Minimal, dependency-free Snowflake ID generator",
+  "main": "snowflake.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test"
+  },
+  "keywords": ["snowflake", "id", "generator"],
+  "author": "",
+  "license": "ISC"
+}
